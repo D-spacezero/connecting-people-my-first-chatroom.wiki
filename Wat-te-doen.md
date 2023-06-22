@@ -1,4 +1,12 @@
+
+<img width="1900" alt="Screenshot 2023-06-23 at 00 00 27" src="https://github.com/D-spacezero/connecting-people-my-first-chatroom/assets/112856412/3abdb97a-4441-4717-9757-858bffd1b5aa">
+
+
 Tijdens het maken van deze eerst chatroom werken we niet alleen voor het eerst samen in socket.io maar ook gerbuiken we Adaptable / Railway voor het eerst.
+
+
+***
+
 
 ## Het doel van deze opdracht
 
