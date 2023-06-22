@@ -1,0 +1,5 @@
+Tijdens het maken van deze eerst chatroom werken we niet alleen voor het eerst samen in socket.io maar ook gerbuiken we Adaptable / Railway voor het eerst.
+
+## Het doel van deze opdracht
+
+Het doel van deze deeltaak is ons warm te maken op het gebied van Socket.io. We leren het te gebruiken en krijgen inzicht van hoe handig dit eigelijk kan zijn dit ook in vervolg te gebruiken. We maken een chatroom en zetten deze om zodat die past bij de huisstijl van de opdrachtgever. Is dit gelukt dan is de opdracht volbracht.
