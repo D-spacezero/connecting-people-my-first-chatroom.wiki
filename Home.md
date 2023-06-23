@@ -16,5 +16,5 @@ Het doel van deze deeltaak is ons warm te maken op het gebied van Socket.io. We 
 ## Lees meer
 
 ### [Ontwerpen](https://github.com/D-spacezero/connecting-people-my-first-chatroom/wiki/1.-Ontwerpen)
-### [Bouwenn](https://github.com/D-spacezero/connecting-people-my-first-chatroom/wiki/2.-Bouwen)
+### [Bouwen](https://github.com/D-spacezero/connecting-people-my-first-chatroom/wiki/2.-Bouwen)
 ### [Intergreren](https://github.com/D-spacezero/connecting-people-my-first-chatroom/wiki/3.-Intergreren)
